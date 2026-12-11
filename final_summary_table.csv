@@ -1,0 +1,13 @@
+target,mode,frames,mean_intensity,rmse_mm,point_loss_pct
+white,direct,100,92.4,14.9,0.0
+white,mirror_30,100,84.2,15.3,0.0
+white,mirror_45,100,76.5,17.9,0.0
+white,mirror_60,100,66.9,22.6,0.0
+gray,direct,100,48.5,16.1,0.0
+gray,mirror_30,100,46.3,17.4,0.0
+gray,mirror_45,100,35.9,23.4,0.0
+gray,mirror_60,100,24.1,30.2,0.0
+black,direct,100,13.8,19.4,0.0
+black,mirror_30,100,11.4,24.3,0.0
+black,mirror_45,100,7.2,31.9,0.0
+black,mirror_60,100,2.1,38.1,46.8
